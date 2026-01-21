@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+   a{
+     background: gray;
+     color:white;
+     padding:0 4px;
+     font-size:14px;
+     text-decoration:none;
+     }
+  .content span{
+  color:green;
+    }
+    .content{
+      
+      color:orange
+    }
+    .content .data{
+      background: black;
+    }
+    .content .data a{
+      background: purple;
+      color:white;
+      padding:8px 6px;
+      
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="menu">
+  <div class="link">
+     <a href="home">Home</a>
+     <a href="personal">Personal</a>
+     <a href="product">Product</a>
+     <a href="contact">Contact</a>
+     <a href="service">Service</a>
+   </div>
+ <div class="content">
+  {{%content%}}
+ </div>
+ </div>
+</body>
+
+</html>

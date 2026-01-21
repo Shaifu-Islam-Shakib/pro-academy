@@ -1,0 +1,266 @@
+[
+  {
+   "_id": "$oid:673614811bef99a374f93c0c",
+   "index": 0,
+   "name": "Aurelia Gonzales",
+   "isActive": false,
+   "age": 20,
+   "gender": "female",
+   "eyeColor": "green",
+   "favoriteFruit": "banana",
+   "company": {
+      "title": "YURTURE",
+      "email": "aureliagonzales@yurture.com",
+      "phone": "+1 (940) 501-3963",
+      "location": {
+         "country": "USA",
+         "address": "694 Hewes Street"
+      }
+   },
+   "tags": [
+      "enim",
+      "id",
+      "velit",
+      "ad",
+      "consequat"
+   ],
+   "registered": "$date:2024-11-14T15:17:21.296Z",
+   "__v": 0
+},
+{
+   "_id": "$oid:673614811bef99a374f93c0d",
+   "index": 1,
+   "name": "Kitty Snow",
+   "isActive": false,
+   "age": 38,
+   "gender": "female",
+   "eyeColor": "blue",
+   "favoriteFruit": "apple",
+   "company": {
+      "title": "DIGITALUS",
+      "email": "kittysnow@digitalus.com",
+      "phone": "+1 (949) 568-3470",
+      "location": {
+         "country": "Italy",
+         "address": "154 Arlington Avenue"
+      }
+   },
+   "tags": [
+      "ut",
+      "voluptate",
+      "consequat",
+      "consequat"
+   ],
+   "registered": "$date:2024-11-14T15:17:21.302Z",
+   "__v": 0
+},
+{
+   "_id": "$oid:673614811bef99a374f93c0e",
+   "index": 2,
+   "name": "Hays Wise",
+   "isActive": false,
+   "age": 24,
+   "gender": "male",
+   "eyeColor": "green",
+   "favoriteFruit": "strawberry",
+   "company": {
+      "title": "EXIAND",
+      "email": "hayswise@exiand.com",
+      "phone": "+1 (801) 583-3393",
+      "location": {
+         "country": "France",
+         "address": "795 Borinquen Pl"
+      }
+   },
+   "tags": [
+      "amet",
+      "ad",
+      "elit",
+      "ipsum"
+   ],
+   "registered": "$date:2024-11-14T15:17:21.304Z",
+   "__v": 0
+},
+{
+   "_id": "$oid:673614811bef99a374f93c0f",
+   "index": 3,
+   "name": "Karyn Rhodes",
+   "isActive": true,
+   "age": 39,
+   "gender": "female",
+   "eyeColor": "green",
+   "favoriteFruit": "strawberry",
+   "company": {
+      "title": "RODEMCO",
+      "email": "karynrhodes@rodemco.com",
+      "phone": "+1 (801) 505-3760",
+      "location": {
+         "country": "USA",
+         "address": "521 Seigel Street"
+      }
+   },
+   "tags": [
+      "cillum",
+      "exercitation",
+      "excepteur"
+   ],
+   "registered": "$date:2024-11-14T15:17:21.307Z",
+   "__v": 0
+},
+{
+   "_id": "$oid:673614811bef99a374f93c10",
+   "index": 4,
+   "name": "Alison Farmer",
+   "isActive": false,
+   "age": 33,
+   "gender": "female",
+   "eyeColor": "brown",
+   "favoriteFruit": "banana",
+   "company": {
+      "title": "OTHERSIDE",
+      "email": "alisonfarmer@otherside.com",
+      "phone": "+1 (902) 572-3954",
+      "location": {
+         "country": "Italy",
+         "address": "356 Newkirk Placez"
+      }
+   },
+   "tags": [
+      "deserunt",
+      "et",
+      "duis",
+      "dolor"
+   ],
+   "registered": "$date:2024-11-14T15:17:21.312Z",
+   "__v": 0
+},
+{
+   "_id": "$oid:673614811bef99a374f93c11",
+   "index": 5,
+   "name": "Grace Larson",
+   "isActive": true,
+   "age": 20,
+   "gender": "female",
+   "eyeColor": "blue",
+   "favoriteFruit": "apple",
+   "company": {
+      "title": "OVOLO",
+      "email": "gracelarson@ovolo.com",
+      "phone": "+1 (930) 510-3310",
+      "location": {
+         "country": "USA",
+         "address": "932 Linden Street"
+      }
+   },
+   "tags": [
+      "fugiat",
+      "minim"
+   ],
+   "registered": "$date:2024-11-14T15:17:21.314Z",
+   "__v": 0
+},
+{
+   "_id": "$oid:673614811bef99a374f93c12",
+   "index": 6,
+   "name": "Carmella Morse",
+   "isActive": false,
+   "age": 39,
+   "gender": "female",
+   "eyeColor": "green",
+   "favoriteFruit": "apple",
+   "company": {
+      "title": "SHEPARD",
+      "email": "carmellamorse@shepard.com",
+      "phone": "+1 (829) 478-3744",
+      "location": {
+         "country": "Germany",
+         "address": "379 Tabor Court"
+      }
+   },
+   "tags": [
+      "amet",
+      "cillum"
+   ],
+   "registered": "$date:2024-11-14T15:17:21.315Z",
+   "__v": 0
+},
+{
+   "_id": "$oid:673614811bef99a374f93c13",
+   "index": 7,
+   "name": "Anastasia Blake",
+   "isActive": true,
+   "age": 40,
+   "gender": "female",
+   "eyeColor": "brown",
+   "favoriteFruit": "strawberry",
+   "company": {
+      "title": "ZERBINA",
+      "email": "anastasiablake@zerbina.com",
+      "phone": "+1 (867) 563-3788",
+      "location": {
+         "country": "Italy",
+         "address": "147 Montague Terrace"
+      }
+   },
+   "tags": [
+      "Lorem",
+      "consequat",
+      "ex",
+      "pariatur",
+      "labore"
+   ],
+   "registered": "$date:2024-11-14T15:17:21.315Z",
+   "__v": 0
+},
+{
+   "_id": "$oid:673614811bef99a374f93c14",
+   "index": 8,
+   "name": "Dale Holman",
+   "isActive": false,
+   "age": 22,
+   "gender": "male",
+   "eyeColor": "green",
+   "favoriteFruit": "strawberry",
+   "company": {
+      "title": "ISONUS",
+      "email": "daleholman@isonus.com",
+      "phone": "+1 (871) 452-3036",
+      "location": {
+         "country": "Italy",
+         "address": "586 Blake Court"
+      }
+   },
+   "tags": [
+      "tempor",
+      "aliqua",
+      "duis"
+   ],
+   "registered": "$date:2024-11-14T15:17:21.319Z",
+   "__v": 0
+},
+{
+   "_id": "$oid:673614811bef99a374f93c15",
+   "index": 9,
+   "name": "Tina Barnett",
+   "isActive": true,
+   "age": 38,
+   "gender": "female",
+   "eyeColor": "blue",
+   "favoriteFruit": "apple",
+   "company": {
+      "title": "JETSILK",
+      "email": "tinabarnett@jetsilk.com",
+      "phone": "+1 (963) 569-3905",
+      "location": {
+         "country": "Germany",
+         "address": "514 Lefferts Avenue"
+      }
+   },
+   "tags": [
+      "veniam",
+      "proident"
+   ],
+   "registered": "$date:2024-11-14T15:17:21.324Z",
+   "__v": 0
+}
+  ]
